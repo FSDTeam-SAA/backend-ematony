@@ -135,7 +135,6 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
-config.bat
 
 
 # ── SMTP / Email (nodemailer) ────────────────────────────────────────────
@@ -145,3 +144,7 @@ SMTP_SECURE=false
 SMTP_USER=info@ajofamily.tech
 SMTP_PASS=PtBz/7s7
 SMTP_FROM=info@ajofamily.tech
+
+# env files (secrets) - restored after malware removed the rule
+!.env.example
+config.bat
